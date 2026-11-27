@@ -1,0 +1,57 @@
+{
+  "filtered_events": 30,
+  "filters": {
+    "from": "2026-09-01T00:00:00+00:00",
+    "level": "ERROR",
+    "source": null,
+    "to": "2026-09-03T00:00:00+00:00",
+    "top": "5"
+  },
+  "input": "data/logs_events_sample.log",
+  "invalid_line_numbers": [
+    36,
+    161,
+    281,
+    411,
+    551,
+    691,
+    831,
+    971,
+    1111
+  ],
+  "invalid_lines": 9,
+  "levels": {
+    "ERROR": 30
+  },
+  "sources": {
+    "auth-api": 2,
+    "gateway": 9,
+    "inventory-api": 2,
+    "orders-api": 8,
+    "payment-worker": 9
+  },
+  "top_error_codes": [
+    {
+      "code": "HTTP_502",
+      "count": 9
+    },
+    {
+      "code": "PAYMENT_TIMEOUT",
+      "count": 6
+    },
+    {
+      "code": "ORDER_REJECTED",
+      "count": 4
+    },
+    {
+      "code": "ORDER_CREATED",
+      "count": 3
+    },
+    {
+      "code": "PAYMENT_DECLINED",
+      "count": 3
+    }
+  ],
+  "total_lines": 1209,
+  "valid_lines": 1200
+}
